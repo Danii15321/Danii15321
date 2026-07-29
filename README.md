@@ -3,7 +3,7 @@
 
 <br>
 <p align="center">
-    <h1 align="center">✩&emsp;TON_PSEUDO&emsp;✩</h1>
+    <h1 align="center">✩&emsp;Daniel Apia&emsp;✩</h1>
 </p>
 
 <p align="center">
