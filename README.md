@@ -51,7 +51,6 @@ Comme disait Archimède : *« Donnez-moi un levier et je soulèverai le monde. �
 ![Codex](https://img.shields.io/badge/Codex-%23412991.svg?style=for-the-badge&logo=openai&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-%23D97757.svg?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Kimi](https://img.shields.io/badge/Kimi-%23000000.svg?style=for-the-badge&logo=moonrepo&logoColor=white)
-![DeepSeek](https://img.shields.io/badge/DeepSeek-%234D6BFE.svg?style=for-the-badge&logo=deepseek&logoColor=white)
 ![OpenClaw](https://img.shields.io/badge/OpenClaw-%231A1A1A.svg?style=for-the-badge&logo=probot&logoColor=white)
 
 **Version Control & CI/CD**  
