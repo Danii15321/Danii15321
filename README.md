@@ -79,28 +79,6 @@ Comme disait Archimède : *« Donnez-moi un levier et je soulèverai le monde. �
 
 </p>
 
-## 📊 Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TON_PSEUDO&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
-  <img src="https://nirzak-streak-stats.vercel.app/?user=TON_PSEUDO&theme=radical&hide_border=true" alt="GitHub Streak" />
-</p>
-<p align="center">
-  <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TON_PSEUDO&theme=radical&hide=html,css,cmake&layout=compact&langs_count=6&hide_border=true" alt="Top Languages" />
-</p>
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=TON_PSEUDO&theme=radical&frame=true&no-bg=true&margin-w=10&row=1" alt="GitHub Trophies" />
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TON_PSEUDO/TON_PSEUDO/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TON_PSEUDO/TON_PSEUDO/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/TON_PSEUDO/TON_PSEUDO/output/pacman-contribution-graph.svg">
-</picture>
-
 ### ✍️ Ma citation
 
 <p align="center">
@@ -110,16 +88,13 @@ Comme disait Archimède : *« Donnez-moi un levier et je soulèverai le monde. �
 ## 🌐 On se parle ?
 
 <p align="center">
-  <a href="mailto:TON_EMAIL" target="_blank">
+  <a href="mailto:apiaagoh17@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
-  <a href="https://www.linkedin.com/in/TON_LINKEDIN" target="_blank">
+  <a href="https://www.linkedin.com/in/daniel-apia" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="https://x.com/TON_X" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
-  </a>
-  <a href="https://discord.com/users/TON_ID_DISCORD" target="_blank">
+  <a href="https://discord.com/users/daniel9_72521" target="_blank">
     <img src="https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
   </a>
 </p>
